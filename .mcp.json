@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tiempo": {
+      "command": "uv",
+      "args": ["run", "server.py"]
+    }
+  }
+}
